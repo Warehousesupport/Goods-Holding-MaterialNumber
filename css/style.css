@@ -46,8 +46,8 @@ body{
 }
 
 .header-logo img {
-    max-width: 570px;
-    max-height: 195px;
+    max-width: 285px;
+    max-height: 98px;
     width: auto;
     height: auto;
     object-fit: contain;
