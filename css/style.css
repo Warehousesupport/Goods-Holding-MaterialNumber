@@ -17,6 +17,62 @@ body{
 
 /* Header */
 
+.header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    padding: 12px 25px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    min-height: 65px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo.left {
+    justify-content: flex-start;
+}
+
+.header-logo.right {
+    justify-content: flex-end;
+}
+
+.header-logo img {
+    max-height: 45px;
+    max-width: 130px;
+    width: auto;
+    object-fit: contain;
+}
+
+.header-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .header {
+        padding: 10px 12px;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .header-logo img {
+        max-height: 32px;
+        max-width: 85px;
+    }
+
+    .header-title {
+        font-size: 15px;
+    }
+
+}
+
 .header{
     background:#0a6ed1;
     color:white;
