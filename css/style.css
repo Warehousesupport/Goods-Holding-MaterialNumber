@@ -24,7 +24,7 @@ body{
     padding: 12px 25px;
     background: #ffffff;
     border-bottom: 1px solid #ddd;
-    min-height: 65px;
+    min-height: 70px;
 }
 
 .header-logo {
@@ -41,9 +41,10 @@ body{
 }
 
 .header-logo img {
-    max-height: 45px;
     max-width: 130px;
+    max-height: 48px;
     width: auto;
+    height: auto;
     object-fit: contain;
 }
 
@@ -52,6 +53,21 @@ body{
     font-size: 22px;
     font-weight: 700;
     color: #222;
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 12px;
+    }
+
+    .header-logo img {
+        max-width: 80px;
+        max-height: 32px;
+    }
+
+    .header-title {
+        font-size: 15px;
+    }
 }
 
 /* Mobile */
