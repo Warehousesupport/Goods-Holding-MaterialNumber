@@ -17,18 +17,14 @@ body{
 
 /* Header */
 
-/* HEADER */
 .header {
     display: grid;
     grid-template-columns: 1fr 2fr 1fr;
     align-items: center;
-
-    background-color: #3BB5E4;
-    padding: 12px 25px;
-    min-height: 85px;
-
-    border-bottom: 2px solid #142B4D;
-    border-radius: 6px 6px 0 0;
+    background: #3BB5E4;
+    height: 90px;
+    padding: 0 30px;
+    box-sizing: border-box;
 }
 
 /* LOGO */
@@ -46,39 +42,39 @@ body{
 }
 
 .header-logo img {
-    max-width: 285px;
-    max-height: 98px;
+    display: block;
     width: auto;
-    height: auto;
+    height: 65px;
+    max-width: 190px;
     object-fit: contain;
 }
 
-/* TITLE */
+/* JUDUL */
 .header-title {
     text-align: center;
-    font-size: 24px;
+    font-size: 25px;
     font-weight: 700;
     color: #FFFFFF;
+    white-space: nowrap;
 }
 
 /* MOBILE */
 @media (max-width: 600px) {
-
     .header {
-        min-height: 65px;
-        padding: 8px 12px;
+        height: 70px;
+        padding: 0 12px;
     }
 
     .header-logo img {
-        max-width: 105px;
-        max-height: 42px;
+        height: 43px;
+        max-width: 100px;
     }
 
     .header-title {
         font-size: 15px;
     }
-
 }
+
 
 /* Layout */
 
